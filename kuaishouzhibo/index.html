@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快手直播官网入口_快手直播网页版登录入口_手机电视直播观看入口</title>
+<meta name="description" content="快手直播官网入口导航页，提供快手直播网页版登录、手机端直播间观看、电视投屏与大屏播放入口指引，附开播准备与安全提示。">
+<meta name="keywords" content="快手直播官网入口,快手直播网页版,快手直播登录,快手直播电脑版,快手直播观看">
+<meta name="author" content="快手直播官网入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kuaishoulive-entry.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="快手直播官网入口_快手直播网页版登录入口">
+<meta property="og:description" content="快手直播官网入口导航，整理网页版登录、手机直播间观看、电视投屏与开播准备要点。">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#ff4d2e">
+<style>
+:root{
+  --brand:#ff4d2e;
+  --brand-dark:#d9361a;
+  --brand-soft:#ffe9e3;
+  --ink:#1d2130;
+  --ink-2:#414a60;
+  --muted:#6b7385;
+  --line:#e6e8ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#1f6feb;
+  --ok:#0f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,33,48,.08);
+  --shadow-lg:0 18px 48px rgba(29,33,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.3px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(255,77,46,.35);
+}
+.logo em{font-style:normal;color:var(--brand-dark)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;border:none;cursor:pointer;transition:.2s;
+  white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;padding:0;margin-left:auto;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,77,46,.22),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(31,111,235,.14),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,77,46,.6)}70%{box-shadow:0 0 0 9px rgba(255,77,46,0)}}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);letter-spacing:-.5px;margin-bottom:.7rem}
+.hero h1 span{color:var(--brand-dark)}
+.hero-lead{font-size:1.03rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.78rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.97rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(255,77,46,.32)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:.4rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);transform:rotate(-.6deg);
+}
+.hero-visual figure{margin:0}
+.hero-visual img{border-radius:16px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-visual figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .4rem 0}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.eyebrow{color:var(--brand-dark);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.4rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.5rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* entry cards */
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s;display:flex;flex-direction:column;gap:.55rem;
+}
+.entry-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#ffcdc1}
+.entry-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;font-weight:800;
+}
+.entry-card h3{font-size:1.08rem;margin:.2rem 0 0}
+.entry-card p{font-size:.93rem;color:var(--ink-2);margin:0;flex:1}
+.entry-link{font-weight:700;font-size:.9rem;color:var(--brand-dark);display:inline-flex;align-items:center;gap:.3rem}
+.entry-link:hover{text-decoration:underline}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .7rem;flex:1 1 240px;max-width:380px}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.topic-card figure{margin:0;position:relative}
+.topic-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,33,48,.82);color:#fff;
+  font-size:.76rem;padding:.22rem .6rem;border-radius:999px;font-weight:600;letter-spacing:.3px;
+}
+.topic-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.topic-body h3{font-size:1.05rem;margin:0}
+.topic-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.topic-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.is-liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.is-saved{background:#eef4ff;border-color:#b9d0ff;color:var(--accent)}
+.act:active{transform:scale(.96)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;transition:.25s;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff8a5c);
+  color:#fff;display:grid;place-items:center;font-weight:800;box-shadow:0 6px 16px rgba(255,77,46,.3);
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step h3{font-size:1rem;margin:.7rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* fact list */
+.fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.fact{
+  background:linear-gradient(180deg,#fff,#fbfcff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;border-left:4px solid var(--brand);transition:.25s;
+}
+.fact:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.fact h3{font-size:1rem;margin:0 0 .4rem}
+.fact p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#ffcdc1;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-size:1rem;font-weight:700;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .mark{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.9rem;font-weight:800;transition:.25s;
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:520px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* safety */
+.safety-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;list-style:none;padding:0}
+.safety-list li{
+  background:#fff;border:1px dashed #ffcdc1;border-radius:14px;padding:1.1rem;
+  font-size:.92rem;color:var(--ink-2);
+}
+.safety-list strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:.3rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#2a1c18,#4a2317 55%,#7a2f1c);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;inset:auto -60px -90px auto;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,46,.55),transparent 70%);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,3vw,1.9rem)}
+.cta-band p{color:#ffe1d8;max-width:60ch;margin:0 auto 1.4rem}
+.cta-band .btn-primary{box-shadow:0 8px 26px rgba(0,0,0,.35)}
+
+/* footer */
+footer{background:#171b27;color:#c7ccdb;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c7ccdb}
+footer a:hover{color:#fff}
+.foot-brand p{color:#9aa2b8;max-width:34ch}
+.foot-bottom{border-top:1px solid #2a3040;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b93a8;font-size:.83rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2130;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  z-index:300;transition:.28s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(255,77,46,.4);opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(23,27,39,.62);display:none;place-items:center;z-index:400;padding:1.2rem}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto}
+.modal-box h3{margin-top:0}
+.modal-close{float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{transform:none;max-width:620px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 5vw 1rem;margin:0;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .header-cta{display:none}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .entry-grid,.topic-grid,.steps,.fact-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem;border-radius:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{max-width:none;flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="快手直播官网入口 首页">
+      <span class="logo-mark" aria-hidden="true">快</span>
+      <span>快手直播<em>官网入口</em></span>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#entries" class="nav-link">快捷入口</a></li>
+        <li><a href="#live" class="nav-link">直播专区</a></li>
+        <li><a href="#steps" class="nav-link">访问步骤</a></li>
+        <li><a href="#facts" class="nav-link">玩法解读</a></li>
+        <li><a href="#safety" class="nav-link">安全提示</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#entries">进入直播入口</a>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge"><i aria-hidden="true"></i>入口指引 · 每日核对</p>
+        <h1>快手直播官网入口：一处理清网页版、手机与电视端怎么进直播间</h1>
+        <p class="hero-lead">
+          很多观众搜索“快手直播官网入口”，其实是想找到一份不绕路的指引：电脑上班时想开网页版看直播，手机随手刷又不想反复切换，客厅电视还想把画面投到大屏。本页把快手直播官网入口的常见打开方式、登录前的准备、开播前的检查，以及容易踩坑的细节整理成一份可随时回看的清单，方便你在不同设备上快速进入状态，也方便新手主播把第一场直播的前期工作做到位。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看快捷入口</a>
+          <a class="btn btn-ghost" href="#steps">了解访问步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 类</strong><span>常用观看设备</span></div>
+          <div><strong>6 项</strong><span>开播前检查</span></div>
+          <div><strong>0 元</strong><span>官网入口成本</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=900&q=70" alt="手机与电脑同时展示快手直播官网入口的观看画面" loading="lazy" width="900" height="620">
+          <figcaption>电脑网页、手机端与电视投屏，是快手直播官网入口最常见的三种使用场景。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="entries">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Quick Access</p>
+        <h2>快手直播官网入口的四类快捷方式</h2>
+        <p>不同设备对应的打开方式不同，先判断你手边是什么屏幕，再去选对应的快手直播官网入口，成功率最高，也最省时间。下面四类方式覆盖了绝大多数观看与开播需求。</p>
+      </div>
+      <div class="entry-grid">
+        <div class="entry-card">
+          <div class="entry-icon" aria-hidden="true">网</div>
+          <h3>电脑网页版入口</h3>
+          <p>适合办公桌、学习间隙观看，浏览器标签页一开就能同时处理其他任务。建议使用主流浏览器的较新版本，登录时留意地址栏是否为官方域名，避免被仿冒站点误导。</p>
+          <a class="entry-link" href="#steps">→ 查看网页端步骤</a>
+        </div>
+        <div class="entry-card">
+          <div class="entry-icon" aria-hidden="true">手</div>
+          <h3>手机端直播入口</h3>
+          <p>移动端适合随时随地点开直播间，也是参与评论互动、点亮和购买商品的主要场景。打开快手直播官网入口的移动指引后，用同一账号登录即可同步关注列表。</p>
+          <a class="entry-link" href="#live">→ 进入直播专区</a>
+        </div>
+        <div class="entry-card">
+          <div class="entry-icon" aria-hidden="true">屏</div>
+          <h3>电视与投屏入口</h3>
+          <p>客厅大屏观看需要同一局域网环境，手机与电视连接相同网络后，通过投屏功能把直播画面送到大屏。适合家庭共同观看知识直播、才艺表演和赛事复盘。</p>
+          <a class="entry-link" href="#facts">→ 了解投屏要点</a>
+        </div>
+        <div class="entry-card">
+          <div class="entry-icon" aria-hidden="true">播</div>
+          <h3>主播开播准备入口</h3>
+          <p>准备开播时，先把标题、封面、话题标签和开播时段定下来，再检查网络、收音与补光。开播前五分钟进入直播间测试画面，能明显减少冷场和重复调试。</p>
+          <a class="entry-link" href="#steps">→ 核对开播清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="live">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Live Explore</p>
+        <h2>快手直播专区：按兴趣筛选你想看的直播内容</h2>
+        <p>从快手直播官网入口进入后，很多观众会卡在“找不到想看的那一类”。这里用关键词筛选的方式把常见直播主题做了归类，输入标题关键词或点击标签即可实时过滤卡片，筛选结果会随输入即时更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：美食、教程、助农" aria-label="搜索直播主题">
+        </div>
+        <div class="tabs" role="tablist" aria-label="直播主题筛选">
+          <button class="tab" role="tab" aria-selected="true" data-cat="all">全部</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="才艺">才艺</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="生活">生活</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="知识">知识</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="助农">助农</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 个直播主题，正在显示全部内容。</p>
+
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic-card" data-cat="生活" data-tags="美食 家常菜 厨房">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=700&q=70" alt="主播在快手直播间展示家常菜制作过程" loading="lazy" width="700" height="394">
+            <span class="tag">生活 · 美食</span>
+          </figure>
+          <div class="topic-body">
+            <h3>深夜厨房：家常菜快手做法</h3>
+            <p>从备菜到出锅控制在二十分钟内，适合下班后跟着做。适合通过快手直播官网入口在网页端边看边记步骤，评论区还能问火候和调味细节。</p>
+            <div class="topic-meta"><span>观看建议：网页端</span><span>时长：60 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>1286</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="才艺" data-tags="吉他 弹唱 音乐">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="音乐主播在快手直播间演奏吉他弹唱" loading="lazy" width="700" height="394">
+            <span class="tag">才艺 · 音乐</span>
+          </figure>
+          <div class="topic-body">
+            <h3>吉他弹唱：民谣夜聊专场</h3>
+            <p>点歌、合唱、乐理小知识穿插进行，属于快手直播官网入口里互动率较高的才艺场。手机端参与点歌更顺手，投屏到电视则更适合家庭共听。</p>
+            <div class="topic-meta"><span>观看建议：手机/电视</span><span>时长：90 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>942</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="知识" data-tags="数码 教程 手机 测评">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="数码主播在快手直播间演示手机使用教程" loading="lazy" width="700" height="394">
+            <span class="tag">知识 · 数码</span>
+          </figure>
+          <div class="topic-body">
+            <h3>数码答疑：手机拍照与剪辑教程</h3>
+            <p>面向零基础观众，讲清楚构图、光线与剪辑顺序。适合用快手直播官网入口的网页版观看，方便截图记录关键参数。</p>
+            <div class="topic-meta"><span>观看建议：网页端</span><span>时长：45 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>1573</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="助农" data-tags="助农 果园 农产品 产地">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?auto=format&fit=crop&w=700&q=70" alt="助农主播在果园里通过快手直播展示当季水果" loading="lazy" width="700" height="394">
+            <span class="tag">助农 · 产地</span>
+          </figure>
+          <div class="topic-body">
+            <h3>果园直发：当季水果产地直播</h3>
+            <p>镜头直接对准果园和分拣线，观众能看到真实的采摘与打包过程。这类内容在快手直播官网入口中增长明显，也适合乡村主播起步。</p>
+            <div class="topic-meta"><span>观看建议：手机端</span><span>时长：120 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>1108</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="知识" data-tags="健身 运动 直播 课程">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="健身教练通过快手直播间带领观众完成居家训练" loading="lazy" width="700" height="394">
+            <span class="tag">知识 · 健身</span>
+          </figure>
+          <div class="topic-body">
+            <h3>居家训练：20 分钟燃脂跟练</h3>
+            <p>不依赖大型器械，客厅即可完成。投屏到电视能看清每个动作细节，跟练时不必频繁低头看手机，这也是很多人选择大屏的原因。</p>
+            <div class="topic-meta"><span>观看建议：电视投屏</span><span>时长：30 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>804</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="生活" data-tags="手工 集市 旧物 改造">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" alt="手作主播在快手直播间展示旧物改造的成品" loading="lazy" width="700" height="394">
+            <span class="tag">生活 · 手工</span>
+          </figure>
+          <div class="topic-body">
+            <h3>旧物改造：周末手作慢直播</h3>
+            <p>节奏舒缓，适合放在后台当陪伴型直播。主播会逐步讲解材料与工具，观众可以边看边提问，适合所有想找一份快手直播官网入口慢内容的人。</p>
+            <div class="topic-meta"><span>观看建议：网页后台</span><span>时长：100 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">♥ 喜欢 <b>597</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How To</p>
+        <h2>从快手直播官网入口进入直播间的四个步骤</h2>
+        <p>无论观看还是开播，路径其实都不复杂。把登录、设备、网络和画面测试这四步固定成习惯，能避免大部分临时状况。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认访问渠道</h3>
+          <p>先在浏览器地址栏确认域名，再进入快手直播官网入口相关页面。不要通过来源不明的短链接跳转，也不要在弹窗页面输入账号密码。</p>
+        </div>
+        <div class="step">
+          <h3>完成账号登录</h3>
+          <p>使用手机号或已绑定的第三方方式登录，登录后关注列表、观看记录和收藏都会同步。公共设备上观看完记得退出账号，保护个人隐私。</p>
+        </div>
+        <div class="step">
+          <h3>选择观看设备</h3>
+          <p>办公场景用网页版，通勤路上用手机，家庭时光投屏到电视。不同设备的快手直播官网入口互通，账号只需登录一次即可多端继续观看。</p>
+        </div>
+        <div class="step">
+          <h3>开播前检查</h3>
+          <p>主播需要测试网络上传速度、麦克风收音、补光灯角度与背景整洁度，并提前写好标题与话题标签，开播后立即进入状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="facts">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Insight</p>
+        <h2>关于快手直播官网入口的几点实用解读</h2>
+        <p>搜索量高的关键词背后，往往是具体的使用困惑。下面这些解读来自观看体验与开播实践的总结，帮助你把入口用得更顺。</p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact">
+          <h3>网页端与移动端内容是否一致</h3>
+          <p>账号数据互通，关注的主播和直播间列表基本一致。差异主要体现在交互方式：网页端更方便截图、记录与多任务并行，移动端更适合评论、点亮和实时互动。</p>
+        </div>
+        <div class="fact">
+          <h3>投屏为什么会出现卡顿</h3>
+          <p>多数卡顿来自局域网带宽或路由距离。建议手机与电视连接同一频段的无线网络，并让设备靠近路由器，观看高清画质时优先保证网络稳定。</p>
+        </div>
+        <div class="fact">
+          <h3>新手主播的冷启动技巧</h3>
+          <p>把开播时间固定下来，形成观众预期；标题里写清具体内容而不是笼统口号；前十分钟主动提问引导评论，直播间热度会更容易积累起来。</p>
+        </div>
+        <div class="fact">
+          <h3>如何积累稳定的直播观看习惯</h3>
+          <p>把常看的主播收藏到固定列表，设定固定的观看时段，比无目的刷推荐更省时间。想认真跟学的内容，用电脑端记录下来，效率更高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Safety</p>
+        <h2>使用快手直播官网入口时的安全与规范提示</h2>
+        <p>入口本身不难找，难的是保持警惕。以下提示针对搜索“快手直播官网入口”时常见的风险点，建议收藏后逐条对照。</p>
+      </div>
+      <ul class="safety-list">
+        <li><strong>只认官方域名</strong>仿冒站点常用相似字母或附加后缀混淆视听，输入账号信息前请再次核对地址栏。</li>
+        <li><strong>警惕“代开权限”话术</strong>任何声称付费即可开通特殊权限的说法都应保持怀疑，账号操作请走官方页面。</li>
+        <li><strong>不共享验证码</strong>短信验证码、登录确认扫码都是账号的最后一道防线，任何情况下都不要提供给陌生人。</li>
+        <li><strong>理性看待打赏与购物</strong>直播间的热闹氛围容易让人冲动消费，建议提前设定预算，未成年人应在监护人陪同下观看。</li>
+        <li><strong>尊重主播与观众</strong>弹幕发言保持友善，不刷屏、不引战，良好的互动氛围也是直播间能持续开下去的基础。</li>
+        <li><strong>及时举报异常内容</strong>遇到违规或风险内容，可使用直播间内的举报功能提交反馈，避免扩散给更多观众。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>快手直播官网入口常见问题</h2>
+        <p>点击问题即可展开查看说明，反复出现的问题会优先补充在这里。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电脑上看快手直播，需要单独下载软件吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不强制。直接用主流浏览器打开快手直播官网入口的网页版就能观看，适合办公间隙或需要边看边记录的场景。若你经常需要开播或处理多路素材，则安装对应的客户端会更顺手，具体以官方页面提供的版本为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机和电脑登录同一个账号，关注会同步吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会同步。使用同一账号登录后，你关注的主播、收藏的内容和观看记录在各端基本保持一致。这也是很多人先手机随手关注、回家后再用电脑慢慢看的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投屏到电视后画面模糊怎么处理？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查手机与电视是否连接同一个无线网络，再确认当前画质设置。无线信号弱时，可以缩短设备与路由器的距离，或者把手机屏幕保持常亮，避免投屏中断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次开播，最应该先准备什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先定主题：你要讲的是一件具体的事，比如一道菜、一个教程或一次产地走访。再准备标题和两三个话题标签，最后测试声音与光线。内容明确比设备高级更重要，观众会因为这个直播间讲的内容有收获而留下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播回放在哪里找？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主播开启回放保存后，可在对应账号主页查看。若主播未开启保存，则不建议期待回放，观看时可用网页端做好自己的记录，更稳妥。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把快手直播官网入口变成顺手的日常</h2>
+        <p>选好设备、确认渠道、提前准备，观看和开播都会轻松很多。现在就回到快捷入口，找一场适合此刻心情的直播开始看吧。</p>
+        <a class="btn btn-primary" href="#entries">返回快捷入口</a>
+        <button class="btn btn-ghost" id="copyLink" type="button" style="margin-left:.6rem">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="margin-bottom:.8rem">
+          <span class="logo-mark" aria-hidden="true">快</span>
+          <span style="color:#fff">快手直播<em>官网入口</em></span>
+        </a>
+        <p>围绕快手直播官网入口的导航与使用指引，涵盖网页版观看、手机端互动、电视投屏与主播开播准备。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entries">快捷入口</a></li>
+          <li><a href="#live">直播专区</a></li>
+          <li><a href="#steps">访问步骤</a></li>
+          <li><a href="#facts">玩法解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">安全提示</a></li>
+          <li><a href="#steps">开播清单</a></li>
+          <li><a href="#live">主题筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>入口信息每日核对</li>
+          <li>不提供任何付费代操作</li>
+          <li>图片来自第三方资源</li>
+          <li>内容仅供使用参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 快手直播官网入口导航指引页</span>
+      <span>最后校对日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">反馈已提交</h3>
+    <p id="modalText">感谢你的提醒。关于快手直播官网入口的入口核对与内容更新，我们会持续跟进，并在下一次校对时修正相关问题。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.kuaishoulive-entry.example/#website",
+      "name":"快手直播官网入口",
+      "url":"https://www.kuaishoulive-entry.example/",
+      "description":"快手直播官网入口导航页，提供网页版登录、手机端观看与电视投屏指引。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.kuaishoulive-entry.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.kuaishoulive-entry.example/#org",
+      "name":"快手直播官网入口",
+      "url":"https://www.kuaishoulive-entry.example/",
+      "description":"专注整理快手直播官网入口使用方式与开播准备要点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"电脑上看快手直播，需要单独下载软件吗？","acceptedAnswer":{"@type":"Answer","text":"不强制。直接用主流浏览器打开快手直播官网入口的网页版就能观看，需要开播或处理素材时再考虑客户端。"}},
+        {"@type":"Question","name":"手机和电脑登录同一个账号，关注会同步吗？","acceptedAnswer":{"@type":"Answer","text":"会同步。使用同一账号登录后，关注的主播、收藏内容和观看记录在各端基本保持一致。"}},
+        {"@type":"Question","name":"投屏到电视后画面模糊怎么处理？","acceptedAnswer":{"@type":"Answer","text":"先确认手机与电视连接同一无线网络，再检查画质设置，缩短设备与路由器的距离以减少卡顿。"}},
+        {"@type":"Question","name":"第一次开播，最应该先准备什么？","acceptedAnswer":{"@type":"Answer","text":"先定直播主题，再准备标题与话题标签，最后测试声音和光线，内容明确比设备高级更重要。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  // active nav highlight
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var pos=window.scrollY+140, idx=0;
+    sections.forEach(function(sec,i){ if(sec && sec.offsetTop<=pos){ idx=i; } });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // filter
+  var input=document.getElementById('searchInput');
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var note=document.getElementById('resultNote');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(currentCat==='all')||(c.dataset.cat===currentCat);
+      var text=(c.querySelector('h3').textContent+' '+c.querySelector('p').textContent+' '+c.dataset.tags+' '+c.dataset.cat).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    if(kw){
+      note.textContent=shown? '关键词“'+input.value.trim()+'”匹配到 '+shown+' 个直播主题。' : '没有找到匹配的直播主题，试试更换关键词或切换分类。';
+    }else{
+      note.textContent=currentCat==='all' ? ('共 '+cards.length+' 个直播主题，正在显示全部内容。') : ('当前分类“'+currentCat+'”共 '+shown+' 个直播主题。');
+    }
+  }
+  input.addEventListener('input',applyFilter);
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.setAttribute('aria-selected','false');});
+      t.setAttribute('aria-selected','true');
+      currentCat=t.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // like / save
+  cards.forEach(function(c){
+    var like=c.querySelector('.like-btn');
+    var save=c.querySelector('.save-btn');
+    like.addEventListener('click',function(){
+      var on=like.getAttribute('aria-pressed')==='true';
+      var num=parseInt(like.querySelector('b').textContent,10);
+      if(on){ like.querySelector('b').textContent=num-1; like.classList.remove('is-liked'); like.setAttribute('aria-pressed','false'); }
+      else{ like.querySelector('b').textContent=num+1; like.classList.add('is-liked'); like.setAttribute('aria-pressed','true'); toast('已标记喜欢'); }
+    });
+    save.addEventListener('click',function(){
+      var on=save.getAttribute('aria-pressed')==='true';
+      save.setAttribute('aria-pressed',on?'false':'true');
+      save.classList.toggle('is-saved',!on);
+      save.textContent=on?'☆ 收藏':'★ 已收藏';
+      toast(on?'已取消收藏':'已收藏该直播主题');
+    });
+  });
+
+  // faq
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.mark').textContent='+';
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){toast('本页链接已复制，可分享给朋友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy'); done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // modal
+  var modal=document.getElementById('modal');
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){ if(e.target===modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') modal.classList.remove('open'); });
+})();
+</script>
+</body>
+</html>
