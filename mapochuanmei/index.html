@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻婆传媒_成都品牌内容创意机构_短视频拍摄与整合营销</title>
+<meta name="description" content="麻婆传媒是成都本土品牌内容创意机构，提供短视频拍摄、品牌视觉设计、直播运营与整合营销传播，服务川渝餐饮、文旅与新消费品牌。">
+<meta name="keywords" content="麻婆传媒,成都短视频拍摄,品牌内容创意,整合营销传播,成都MCN,直播运营">
+<link rel="canonical" href="https://www.mapo-media.example/">
+<meta property="og:title" content="麻婆传媒_成都品牌内容创意机构_短视频拍摄与整合营销">
+<meta property="og:description" content="麻婆传媒，成都本土内容创意与整合营销机构，专注短视频拍摄、品牌视觉、直播运营。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻婆传媒",
+  "alternateName": "Mapo Media",
+  "url": "https://www.mapo-media.example/",
+  "logo": "https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=200&q=70",
+  "description": "麻婆传媒是一家立足成都的品牌内容创意机构，提供短视频拍摄、品牌视觉设计、直播运营与整合营销传播服务。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "成都市",
+    "addressRegion": "四川省",
+    "addressCountry": "CN"
+  },
+  "areaServed": "中国",
+  "sameAs": ["https://weibo.com/mapomedia", "https://www.douyin.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#C0342B;
+  --brand-dark:#8E211C;
+  --brand-soft:#FBE9E6;
+  --accent:#1F6F6B;
+  --accent-soft:#E4F1F0;
+  --ink:#1B1F24;
+  --ink-2:#3C444D;
+  --muted:#6B7580;
+  --line:#E3E7EC;
+  --bg:#F6F8FA;
+  --white:#FFFFFF;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,31,36,.08);
+  --shadow-lg:0 16px 44px rgba(27,31,36,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .88rem,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,5vw,5rem) 0}
+.section--white{background:var(--white)}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.2vw,2rem);margin-bottom:.6rem}
+h3{font-size:clamp(1.05rem,1.3vw,1.22rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--brand);
+  font-weight:700;margin-bottom:.55rem;text-transform:uppercase;
+}
+.sub{color:var(--muted);max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(192,52,43,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.16em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{color:var(--brand);font-weight:700}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;transition:background .2s,transform .2s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#1B1F24 0%,#49201D 55%,#8E211C 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(192,52,43,.55),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(31,111,107,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.6rem,6vw,5.2rem) 0;
+}
+.hero h1{font-size:clamp(1.75rem,4.1vw,3.05rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#FFC9BF}
+.hero p.lead{margin-top:1rem;color:#E4E8EC;max-width:44ch;font-size:clamp(.95rem,1.2vw,1.08rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:.28rem .8rem;
+  font-size:.82rem;color:#F2F5F7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.94rem;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(192,52,43,.4)}
+.btn-primary:hover{background:#D8433A;transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:rgba(255,255,255,.14);border-top:1px solid rgba(255,255,255,.16);
+}
+.hero-stats div{padding:1.1rem .6rem;text-align:center;background:rgba(27,31,36,.28)}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:#FFD8D1}
+.hero-stats span{font-size:.8rem;color:#CBD2D8}
+
+/* generic cards */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#F0C6C1}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1rem;
+}
+.card.alt .icon{background:var(--accent-soft);color:var(--accent)}
+
+/* filter + article cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin:1.4rem 0 1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.86rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:min(280px,100%)}
+.search-box input{border:0;outline:0;background:transparent;flex:1;font-size:.9rem;padding:.3rem 0;min-width:0}
+.search-box button{background:var(--accent);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:700}
+.search-note{font-size:.84rem;color:var(--muted);margin-bottom:1rem;min-height:1.4em}
+
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}
+.post{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.post-thumb{position:relative;overflow:hidden;background:var(--bg)}
+.post-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.post:hover .post-thumb img{transform:scale(1.05)}
+.post-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,31,36,.8);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.post-body{padding:1.1rem 1.15rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-body h3{font-size:1.03rem}
+.post-body p{color:var(--ink-2);font-size:.9rem;flex:1}
+.post-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--muted)}
+.post-actions{display:flex;align-items:center;gap:.4rem;border-top:1px solid var(--line);padding-top:.7rem;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:var(--muted);
+  padding:.3rem .55rem;border-radius:8px;transition:.2s;
+}
+.act:hover{background:var(--bg);color:var(--brand)}
+.act.liked{color:var(--brand);font-weight:700}
+.act.saved{color:var(--accent);font-weight:700}
+.act[aria-pressed="true"] .dot{background:currentColor}
+.act .dot{width:6px;height:6px;border-radius:50%;background:transparent}
+
+/* process */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-16px;left:1.1rem;background:var(--brand);color:#fff;
+  font-size:.8rem;font-weight:800;padding:.2rem .6rem;border-radius:8px;
+}
+.step h3{margin:.5rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-2)}
+
+/* case / gallery */
+.case-strip{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:stretch}
+.case-hero{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--white)}
+.case-hero img{aspect-ratio:16/9;object-fit:cover}
+.case-side{display:grid;gap:1.1rem;grid-template-rows:repeat(2,1fr)}
+.case-side .mini{display:flex;gap:.9rem;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.85rem;align-items:center;transition:transform .2s}
+.case-side .mini:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.case-side img{width:92px;height:74px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.case-side h3{font-size:.98rem}
+.case-side p{font-size:.83rem;color:var(--muted)}
+
+/* clients marquee-ish grid */
+.clients{display:grid;grid-template-columns:repeat(6,1fr);gap:.9rem}
+.client{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.9rem;
+  text-align:center;font-size:.86rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.client:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-3px)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;margin-top:1.3rem}
+.faq{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-weight:700;font-size:.96rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq[open] .faq-q .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-q{background:none;border:0;cursor:pointer}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.contact-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.info-row{display:flex;gap:.8rem;padding:.75rem 0;border-bottom:1px dashed var(--line)}
+.info-row:last-child{border-bottom:0}
+.info-row span.k{font-size:.82rem;color:var(--muted);min-width:74px}
+.form-field{display:grid;gap:.35rem;margin-bottom:.9rem}
+.form-field label{font-size:.85rem;color:var(--ink-2);font-weight:600}
+.form-field input,.form-field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;font-size:.92rem;
+  background:var(--bg);color:var(--ink);
+}
+.form-field input:focus,.form-field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent);background:#fff}
+.form-msg{font-size:.86rem;color:var(--accent);min-height:1.4em;font-weight:600}
+
+/* footer */
+.site-footer{background:#161A1F;color:#B9C2CB;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#B9C2CB;font-size:.88rem;transition:color .2s;display:inline-block;padding:.15rem 0}
+.site-footer a:hover{color:#FFC9BF}
+.footer-bottom{border-top:1px solid #2A3138;margin-top:1.8rem;padding-top:1rem;display:flex;
+  flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8892A0}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);z-index:200;transition:transform .35s cubic-bezier(.2,.9,.3,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:.3s;z-index:120;font-size:1.05rem;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .post-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .clients{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  .case-strip{grid-template-columns:1fr}
+  .case-side{grid-template-rows:none}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem;
+    display:none;box-shadow:var(--shadow-lg);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem;font-size:.96rem}
+  .header-cta{display:none}
+  .header-inner{position:relative}
+  .g3,.g2,.g4,.post-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .search-box{margin-left:0;width:100%}
+  .clients{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="麻婆传媒首页">
+      <span class="logo-mark" aria-hidden="true">麻</span>
+      <span>麻婆传媒<small>MAPO MEDIA</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <a href="#services">核心服务</a>
+      <a href="#works">案例与动态</a>
+      <a href="#process">服务流程</a>
+      <a href="#clients">合作品牌</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+      <a class="header-cta" href="#contact">预约提案</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成都本土内容创意机构</span>
+        <h1 id="hero-title">麻婆传媒：让好内容在<em>短视频</em>里被真正看见</h1>
+        <p class="lead">从创意策划、短视频拍摄到直播运营与整合营销传播，麻婆传媒为川渝餐饮、文旅与新消费品牌搭建可持续增长的内容中台。一支懂本地、懂平台、懂生意的团队，把品牌故事拆成一条条可被传播与转化的内容。</p>
+        <div class="hero-tags" aria-label="麻婆传媒擅长领域">
+          <span>短视频拍摄</span><span>品牌视觉设计</span><span>直播运营</span><span>达人内容共创</span><span>整合营销传播</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看内容案例</a>
+          <a class="btn btn-ghost" href="#contact">聊聊你的品牌</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70" alt="麻婆传媒短视频拍摄团队在成都影棚内进行品牌内容拍摄" loading="lazy">
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="hero-stats">
+        <div><strong>9 年</strong><span>成都内容与整合营销经验</span></div>
+        <div><strong>480+</strong><span>品牌内容项目交付</span></div>
+        <div><strong>2.6 亿</strong><span>累计内容全网曝光</span></div>
+        <div><strong>32 人</strong><span>策划拍摄直播核心团队</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--white" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <span class="eyebrow">核心服务</span>
+      <h2 id="services-title">麻婆传媒能帮你做什么</h2>
+      <p class="sub">我们不只交付成片，也不只做一次性的传播活动。麻婆传媒把品牌内容当成一套需要长期运转的系统：策略先行、内容量产、数据复盘、持续迭代，让短视频与品牌资产彼此成就。</p>
+
+      <div class="grid g3" style="margin-top:1.9rem">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>短视频拍摄与内容量产</h3>
+          <p>从探店、产品实拍到人物故事，麻婆传媒在成都自有影棚与川西外景资源，按平台调性完成脚本、拍摄、剪辑与投流适配，稳定输出可用素材。</p>
+        </article>
+        <article class="card alt reveal">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>品牌视觉与IP形象设计</h3>
+          <p>为餐饮、文旅、茶饮与新消费品牌打造统一的视觉语言：LOGO、包装、门店物料与账号视觉规范，让每一次曝光都在加深同一份品牌记忆。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>直播运营与货盘策划</h3>
+          <p>组建本地直播团队，完成选品排期、场控脚本、直播间搭建与数据诊断。麻婆传媒帮助品牌把内容流量沉淀为复购，而不是一次性的热闹。</p>
+        </article>
+        <article class="card alt reveal">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>达人矩阵与内容共创</h3>
+          <p>依托成都及川渝地区本地达人资源池，进行达人筛选、内容共创与效果结算，搭配素人铺量与中腰部达人投放，形成有层次的传播声量。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>整合营销传播策划</h3>
+          <p>围绕新品上市、节点营销与城市活动，打通内容、投放、线下事件与私域承接，麻婆传媒提供从创意到复盘的完整整合营销方案。</p>
+        </article>
+        <article class="card alt reveal">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>账号代运营与数据复盘</h3>
+          <p>为品牌官方账号提供内容日历、发布节奏与互动管理，并通过周度数据看板调整选题方向，让账号在半年内形成稳定的内容辨识度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works / dynamic feed -->
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <span class="eyebrow">案例与内容动态</span>
+      <h2 id="works-title">麻婆传媒近期内容动态与项目案例</h2>
+      <p class="sub">按类别筛选，或直接搜索你关心的关键词，看看麻婆传媒如何把创意落地为可复用的内容资产。</p>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="案例类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="餐饮" aria-pressed="false">餐饮品牌</button>
+          <button class="chip" data-filter="文旅" aria-pressed="false">文旅目的地</button>
+          <button class="chip" data-filter="新消费" aria-pressed="false">新消费</button>
+          <button class="chip" data-filter="直播" aria-pressed="false">直播运营</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索案例">
+          <input type="search" id="searchInput" placeholder="搜索案例、服务或关键词" aria-label="搜索案例内容">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="search-note" id="searchNote" role="status" aria-live="polite"></p>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-cat="餐饮" data-text="川菜馆 老字号 探店 短视频 内容改造">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒为成都川菜品牌拍摄门店探访短视频现场" loading="lazy">
+            <span class="post-cat">餐饮品牌</span>
+          </div>
+          <div class="post-body">
+            <h3>老川菜馆的账号焕新：三个月做出内容辨识度</h3>
+            <p>从「今天卖什么」转向「为什么值得来」，麻婆传媒为该餐饮品牌重新梳理拍摄逻辑，用后厨烟火与师傅手艺建立信任感，单条视频平均完播率提升明显。</p>
+            <div class="post-meta"><span>2026-11-18</span><span>·</span><span>短视频拍摄</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="126"><span class="dot"></span><span class="label">点赞</span> <span class="num">126</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="文旅" data-text="成都 城市漫游 文旅 内容 短视频 传播">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒拍摄成都城市文旅短片，展现街巷与市井生活" loading="lazy">
+            <span class="post-cat">文旅目的地</span>
+          </div>
+          <div class="post-body">
+            <h3>城市漫游系列：把成都街巷拍成可收藏的旅行清单</h3>
+            <p>麻婆传媒为文旅项目策划八集城市漫游短片，以「一家店、一段路、一个人」的叙事结构串联景点，兼顾平台传播与线下导流，内容持续被用户二次转发。</p>
+            <div class="post-meta"><span>2026-10-29</span><span>·</span><span>整合营销传播</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="98"><span class="dot"></span><span class="label">点赞</span> <span class="num">98</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="新消费" data-text="茶饮 包装 品牌视觉 IP 设计 年轻化">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒为本地茶饮新消费品牌设计包装与门店视觉物料" loading="lazy">
+            <span class="post-cat">新消费</span>
+          </div>
+          <div class="post-body">
+            <h3>从包装到账号：新茶饮品牌的视觉统一战役</h3>
+            <p>该品牌此前视觉风格分散，麻婆传媒以「川味松弛感」为主线，统一杯身、门店、社媒封面与视频片头，让用户在不同触点都能认出同一个品牌。</p>
+            <div class="post-meta"><span>2026-10-12</span><span>·</span><span>品牌视觉设计</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="151"><span class="dot"></span><span class="label">点赞</span> <span class="num">151</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="直播" data-text="直播 运营 场控 数据复盘 复购">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒直播运营团队在成都直播间进行场控与数据监控" loading="lazy">
+            <span class="post-cat">直播运营</span>
+          </div>
+          <div class="post-body">
+            <h3>直播间里没有奇迹，只有更细的脚本与复盘</h3>
+            <p>麻婆传媒为本地食品品牌搭建直播小组，从货盘排序到话术节奏逐帧复盘，把「讲清楚产品」放在「喊价格」之前，三个月内自然流量占比稳步提高。</p>
+            <div class="post-meta"><span>2026-09-25</span><span>·</span><span>直播运营</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="74"><span class="dot"></span><span class="label">点赞</span> <span class="num">74</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="餐饮" data-text="火锅 探店 达人共创 内容 排期">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒组织达人在成都火锅门店进行内容共创探店拍摄" loading="lazy">
+            <span class="post-cat">餐饮品牌</span>
+          </div>
+          <div class="post-body">
+            <h3>火锅门店的达人共创：一次探店如何形成矩阵声量</h3>
+            <p>麻婆传媒按「头部定调、腰部铺量、素人补缺口」的节奏组织达人探店，统一内容锚点却保留各自表达，让同一家门店在不同账号里都有新鲜感。</p>
+            <div class="post-meta"><span>2026-09-08</span><span>·</span><span>达人内容共创</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="112"><span class="dot"></span><span class="label">点赞</span> <span class="num">112</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="文旅" data-text="民宿 山野 短视频 内容 预约转化">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="麻婆传媒在川西山地为精品民宿拍摄自然风光短视频" loading="lazy">
+            <span class="post-cat">文旅目的地</span>
+          </div>
+          <div class="post-body">
+            <h3>山野民宿的内容叙事：先讲住进去的感觉</h3>
+            <p>麻婆传媒为该民宿拍摄四季系列短片，用晨雾、柴火与窗光代替硬性卖点，把「值得专程前往」的理由可视化，为预约页面带来更稳定的自然流量。</p>
+            <div class="post-meta"><span>2026-08-20</span><span>·</span><span>短视频拍摄</span></div>
+            <div class="post-actions">
+              <button class="act like" data-count="89"><span class="dot"></span><span class="label">点赞</span> <span class="num">89</span></button>
+              <button class="act save" aria-pressed="false"><span class="dot"></span><span class="label">收藏</span></button>
+              <button class="act share"><span class="dot"></span><span class="label">分享</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--white" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <span class="eyebrow">服务流程</span>
+      <h2 id="process-title">麻婆传媒的四步协作方式</h2>
+      <p class="sub">从第一次沟通到内容上线，我们把不确定的创意变成可以排期、可以验收、可以复用的工作流，让品牌方清楚知道每一步在做什么。</p>
+      <div class="steps" style="margin-top:2.1rem">
+        <article class="step reveal">
+          <h3>需求诊断</h3>
+          <p>了解品牌阶段、目标人群与经营目标，判断内容是否真的能解决问题，先给结论再给方案。</p>
+        </article>
+        <article class="step reveal">
+          <h3>策略与脚本</h3>
+          <p>确定内容主线、账号语气与选题清单，产出可拍摄的分镜脚本与传播节奏表，双方确认后进入执行。</p>
+        </article>
+        <article class="step reveal">
+          <h3>拍摄与制作</h3>
+          <p>麻婆传媒统筹导演、摄影、美术与后期，按批次完成拍摄，确保同一周期内素材风格统一、可切片复用。</p>
+        </article>
+        <article class="step reveal">
+          <h3>上线与复盘</h3>
+          <p>发布后跟踪完播、互动与转化数据，每两周产出复盘建议，把有效选题沉淀为下一轮内容模板。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case strip -->
+  <section class="section" aria-labelledby="case-title">
+    <div class="wrap">
+      <span class="eyebrow">重点项目</span>
+      <h2 id="case-title">正在进行的品牌项目</h2>
+      <div class="case-strip" style="margin-top:1.6rem">
+        <figure class="case-hero reveal">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=70" alt="麻婆传媒在成都城市街区拍摄城市生活主题品牌短片的主视觉画面" loading="lazy">
+          <figcaption style="padding:1rem 1.2rem;color:var(--ink-2);font-size:.92rem">「一城一味」城市品牌短片计划：麻婆传媒联合本地商户共同拍摄，记录成都街巷里的手艺与日常。</figcaption>
+        </figure>
+        <div class="case-side">
+          <article class="mini reveal">
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=300&q=70" alt="麻婆传媒后期团队在成都剪辑室整理品牌短视频素材">
+            <div>
+              <h3>内容中台搭建</h3>
+              <p>为连锁品牌建立素材库与标签体系，让门店级内容可以标准化生产。</p>
+            </div>
+          </article>
+          <article class="mini reveal">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=300&q=70" alt="麻婆传媒在成都举办品牌内容共创工作坊，与客户团队讨论选题">
+            <div>
+              <h3>品牌内容工作坊</h3>
+              <p>两天共创，帮品牌市场团队形成自己的选题判断标准与验收口径。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section class="section section--white" id="clients" aria-labelledby="clients-title">
+    <div class="wrap">
+      <span class="eyebrow">合作品牌</span>
+      <h2 id="clients-title">与麻婆传媒一起做内容的品牌</h2>
+      <p class="sub">覆盖餐饮连锁、景区与民宿、茶饮烘焙、本地生活服务与城市文创。多数客户选择以季度或年度方式持续合作，因为我们更了解把内容做成常青资产。</p>
+      <div class="clients" style="margin-top:1.6rem">
+        <div class="client">锦里食坊</div>
+        <div class="client">蜀巷老灶</div>
+        <div class="client">浣花茶事</div>
+        <div class="client">蜀山云宿</div>
+        <div class="client">宽窄文创</div>
+        <div class="client">青城慢旅</div>
+        <div class="client">榕下烘焙</div>
+        <div class="client">川味小馆</div>
+        <div class="client">城市漫游局</div>
+        <div class="client">郫县豆瓣工坊</div>
+        <div class="client">锦城生活家</div>
+        <div class="client">少城夜食</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于麻婆传媒，你可能想先问这些</h2>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary class="faq-q">麻婆传媒和其他内容公司有什么不同？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">麻婆传媒既做前端创意，也管后端数据与经营目标。我们更在意内容能不能被看完、被搜索、被复用，而不只是片子好不好看。团队长期在成都本地，对川渝餐饮、文旅与消费品牌的真实场景很熟悉。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">一次短视频拍摄大概需要多少预算？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">麻婆传媒按内容形式与拍摄天数分档报价：单日门店探访、产品实拍、人物故事与外景短片成本差异较大。通常建议先以试拍验证方向，再按季度打包，单位内容成本会更低。具体方案会在沟通后提供明细清单。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">服务范围只限成都吗？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">麻婆传媒总部在成都，川西、重庆、西安等周边区域可安排外拍团队；线上内容策划、脚本与账号运营等部分可以远程协作，覆盖全国客户。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">合作周期最短是多久？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">项目制可从一个单集内容或一次活动传播开始。若希望形成稳定曝光，麻婆传媒一般建议以三个月为一个最小验证周期，配合周度节奏推进，让选题与数据互相校准。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">成片版权与素材归属怎么约定？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">成片与原始素材的使用权按合同约定归属品牌方，麻婆传媒保留案例展示权。若涉及出镜人员肖像、音乐与字体授权，我们会在制作前完成合规处理并留存授权文件。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--white" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="eyebrow">联系合作</span>
+      <h2 id="contact-title">把你的品牌故事讲给麻婆传媒听</h2>
+      <p class="sub">留下需求，我们会在一个工作日内回电，先做一次免费的内容诊断，再决定是否合作。</p>
+      <div class="contact-grid" style="margin-top:1.6rem">
+        <div class="contact-card reveal">
+          <h3>联系信息</h3>
+          <div class="info-row"><span class="k">公司名称</span><span>成都麻婆文化传媒有限公司</span></div>
+          <div class="info-row"><span class="k">办公地址</span><span>成都市武侯区玉林片区创意园区 B 座</span></div>
+          <div class="info-row"><span class="k">商务合作</span><span><a href="mailto:bd@mapo-media.example" style="color:var(--brand)">bd@mapo-media.example</a></span></div>
+          <div class="info-row"><span class="k">服务时间</span><span>周一至周五 09:30–18:30</span></div>
+          <div class="info-row"><span class="k">服务区域</span><span>成都 · 川渝 · 全国远程协作</span></div>
+          <p style="margin-top:1rem;color:var(--muted);font-size:.88rem">麻婆传媒接收品牌短视频拍摄、整合营销传播、直播运营与账号代运营的合作咨询。</p>
+        </div>
+        <form class="contact-card reveal" id="contactForm" novalidate>
+          <h3>预约提案</h3>
+          <div class="form-field">
+            <label for="cname">你的称呼</label>
+            <input id="cname" name="name" type="text" placeholder="例如：王女士" required>
+          </div>
+          <div class="form-field">
+            <label for="cbrand">品牌或项目名称</label>
+            <input id="cbrand" name="brand" type="text" placeholder="例如：浣花茶事" required>
+          </div>
+          <div class="form-field">
+            <label for="cmsg">想解决的问题</label>
+            <textarea id="cmsg" name="msg" rows="4" placeholder="例如：门店想做短视频但不知道拍什么，希望先做三个月内容测试。" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交合作需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrap">
+    <h2 id="footer-title" style="font-size:1.1rem;color:#fff;margin-bottom:1.4rem">麻婆传媒 · 成都品牌内容与整合营销</h2>
+    <div class="footer-grid">
+      <div>
+        <h4>关于我们</h4>
+        <p style="font-size:.88rem;color:#98A2AD">麻婆传媒专注短视频拍摄、品牌视觉设计、直播运营与整合营销传播，为川渝餐饮、文旅与新消费品牌提供可持续的内容解决方案。</p>
+      </div>
+      <div>
+        <h4>核心服务</h4>
+        <ul>
+          <li><a href="#services">短视频拍摄</a></li>
+          <li><a href="#services">品牌视觉设计</a></li>
+          <li><a href="#services">直播运营</a></li>
+          <li><a href="#services">整合营销传播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">案例与动态</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#clients">合作品牌</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系麻婆传媒</h4>
+        <ul>
+          <li><a href="#contact">预约品牌诊断</a></li>
+          <li><a href="mailto:bd@mapo-media.example">bd@mapo-media.example</a></li>
+          <li><a href="#contact">成都武侯区创意园区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻婆传媒 MAPO MEDIA · 成都品牌内容创意机构</span>
+      <span>川ICP备示例号 · 本站内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* active nav highlight */
+  var sections=['services','works','process','clients','faq','contact'];
+  var navLinks={};
+  sections.forEach(function(id){
+    var link=nav.querySelector('a[href="#'+id+'"]');
+    if(link) navLinks[id]=link;
+  });
+  if('IntersectionObserver' in window){
+    var navObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){navLinks[k].classList.remove('active');});
+          if(navLinks[e.target.id]) navLinks[e.target.id].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){var el=document.getElementById(id); if(el) navObs.observe(el);});
+  }
+
+  /* reveal on scroll */
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var revObs=new IntersectionObserver(function(entries,obs){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}
+      });
+    },{threshold:.12});
+    revealEls.forEach(function(el){revObs.observe(el);});
+  }else{
+    revealEls.forEach(function(el){el.classList.add('in');});
+  }
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput=document.getElementById('searchInput');
+  var searchNote=document.getElementById('searchNote');
+  var currentFilter='all';
+  var currentQuery='';
+
+  function applyFilters(){
+    var count=0;
+    posts.forEach(function(p){
+      var cat=p.getAttribute('data-cat')||'';
+      var text=(p.getAttribute('data-text')||'')+' '+p.textContent;
+      var catOk=(currentFilter==='all'||cat===currentFilter);
+      var qOk=(currentQuery===''||text.indexOf(currentQuery)>-1);
+      var show=catOk&&qOk;
+      p.style.display=show?'':'none';
+      if(show) count++;
+    });
+    if(currentQuery||currentFilter!=='all'){
+      searchNote.textContent='共找到 '+count+' 条相关内容'+(currentQuery?'，关键词「'+currentQuery+'」':'');
+    }else{
+      searchNote.textContent='';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim();
+    applyFilters();
+    if(currentQuery) toast('已按「'+currentQuery+'」筛选案例');
+  });
+  var debounce;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(debounce);
+    debounce=setTimeout(function(){
+      currentQuery=searchInput.value.trim();
+      applyFilters();
+    },220);
+  });
+
+  /* like / save / share */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var numEl=btn.querySelector('.num');
+      var now=pressed?base:base+1;
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.classList.toggle('liked',!pressed);
+      numEl.textContent=now;
+      toast(!pressed?'已点赞，感谢支持麻婆传媒':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('saved',!on);
+      var label=btn.querySelector('.label');
+      label.textContent=on?'收藏':'已收藏';
+      toast(on?'已取消收藏':'已加入收藏夹');
+    });
+  });
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.post').querySelector('h3').textContent;
+      var link=location.origin+location.pathname+'#works';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title+' '+link).then(function(){
+          toast('链接已复制，可分享给同事');
+        }).catch(function(){toast('分享提示：'+title);});
+      }else{
+        toast('分享提示：'+title);
+      }
+    });
+  });
+
+  /* faq single-open behavior */
+  var faqs=document.querySelectorAll('.faq');
+  faqs.forEach(function(f){
+    f.addEventListener('toggle',function(){
+      if(f.open){faqs.forEach(function(o){if(o!==f)o.open=false;});}
+    });
+  });
+
+  /* contact form */
+  var form=document.getElementById('contactForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var brand=document.getElementById('cbrand').value.trim();
+    var msg=document.getElementById('cmsg').value.trim();
+    if(!name||!brand||!msg){
+      formMsg.style.color='#C0342B';
+      formMsg.textContent='请完整填写称呼、品牌名称与需求描述。';
+      return;
+    }
+    formMsg.style.color='';
+    formMsg.textContent='已收到，麻婆传媒将在 1 个工作日内与你联系。';
+    toast('需求已提交成功');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
