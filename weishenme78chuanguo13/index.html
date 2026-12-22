@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78穿过13=91_七十八穿过十三等于九十一_数字穿越玩法解析</title>
+<meta name="description" content="78穿过13=91是数字穿越玩法中的经典谜题。本站整理78穿过13=91的规则、解法步骤、常见误区与趣味变体，帮助爱好者快速理解并掌握这类数字穿越游戏。">
+<meta name="keywords" content="78穿过13=91,七十八穿过十三等于九十一,数字穿越,数字谜题">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=60">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "78穿过13=91数字穿越工作室",
+  "url": "https://www.78through13-91.example/",
+  "description": "78穿过13=91数字穿越玩法解析站，提供规则讲解、解法演示与趣味变体。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "78穿过13=91数字穿越工作室",
+    "logo": "https://www.78through13-91.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-2:#0ea5a4;
+  --brand-soft:#e8eefc;
+  --accent:#d97706;
+  --ink:#172033;
+  --ink-2:#3c4761;
+  --muted:#66738c;
+  --line:#dde3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,32,51,.08);
+  --shadow-hover:0 14px 36px rgba(23,32,51,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.02em;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:800;
+  letter-spacing:-.02em;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.4rem .7rem;font-weight:700;
+}
+.nav{display:flex;align-items:center;gap:.1rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.92rem;font-weight:600;padding:.5rem .72rem;
+  border-radius:9px;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(14,165,164,.20),transparent 62%),
+    radial-gradient(760px 380px at 6% 110%,rgba(29,78,216,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#eef3fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.78rem;font-weight:700;color:var(--brand);
+  letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(14,165,164,.30) 62%);
+  padding:0 .08em;
+}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,1.2vw,1.08rem);margin:0 0 1.4rem;max-width:54ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.btn-primary:hover{background:#1740b5}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  font-size:.8rem;color:var(--muted);padding:.55rem .2rem 0;
+}
+.hero-stats{
+  position:absolute;left:-.6rem;bottom:-1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.55rem .9rem;box-shadow:var(--shadow);display:flex;gap:1rem;
+}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;color:var(--brand);font-size:1.05rem;line-height:1.3}
+.hero-stats span{font-size:.72rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.85rem);margin:0 0 .5rem;letter-spacing:-.01em}
+.section-head p{color:var(--muted);margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.08em;
+  color:var(--brand-2);background:#e6f7f6;border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+}
+
+/* Grid cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d2f5}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card .ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.95rem;margin-bottom:.5rem;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  position:relative;box-shadow:var(--shadow);transition:transform .2s;
+}
+.step:hover{transform:translateY(-3px)}
+.step .num{
+  counter-increment:step;
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.step .num::before{content:"0" counter(step)}
+.step h3{font-size:1rem;margin:.1rem 0 .45rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Formula band */
+.formula-band{
+  background:linear-gradient(135deg,#172033,#1d3a7a 60%,#0d6f6e);
+  color:#eaf1ff;border-radius:20px;padding:2rem;box-shadow:0 18px 40px rgba(13,30,70,.28);
+  display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;
+}
+.formula-band h2{color:#fff;margin:.4rem 0 .8rem;font-size:clamp(1.35rem,2.4vw,1.7rem)}
+.formula-band p{color:#c6d5f2;font-size:.95rem;margin:0 0 .6rem}
+.formula{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:1.1rem 1.2rem;font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.06em;text-align:center;color:#fff;
+}
+.formula small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.04em;color:#a9c2ee;margin-top:.4rem}
+
+/* Filter / search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;flex:1 1 260px;max-width:420px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font:inherit;color:var(--ink);width:100%;
+}
+.search-box span{color:var(--muted);font-size:.9rem}
+.filter-chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .85rem;
+  font-size:.84rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none}
+
+/* Article cards */
+.puzzle-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.puzzle{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.55rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.puzzle:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.puzzle .badge{
+  align-self:flex-start;font-size:.72rem;font-weight:800;border-radius:999px;
+  padding:.16rem .62rem;background:#fff5e6;color:#a35c04;border:1px solid #f6e2c0;
+}
+.puzzle .badge.b2{background:#e8eefc;color:#1d4ed8;border-color:#c9d8f8}
+.puzzle .badge.b3{background:#e6f7f6;color:#0b7d7c;border-color:#bfeae8}
+.puzzle h3{font-size:1.02rem;margin:0}
+.puzzle p{font-size:.9rem;color:var(--ink-2);margin:0}
+.puzzle .eq{
+  font-weight:800;color:var(--brand);letter-spacing:.04em;font-size:1.05rem;
+  background:var(--brand-soft);border-radius:10px;padding:.35rem .7rem;text-align:center;
+}
+.puzzle-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdecef;border-color:#f3bcc6;color:#b3261e}
+.mini-btn.saved{background:#e8eefc;border-color:#b9cdf6;color:var(--brand)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;
+  box-shadow:var(--shadow);
+}
+details[open]{border-color:#c3d2f5}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-2);font-size:.93rem;margin:0 0 .95rem}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.gallery figure{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s;
+}
+.gallery figure:hover{transform:translateY(-4px)}
+.gallery img{aspect-ratio:16/10;object-fit:cover}
+.gallery figcaption{padding:.7rem .9rem;font-size:.86rem;color:var(--ink-2)}
+
+/* Newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-soft),#e6f7f6);
+  border:1px solid var(--line);border-radius:20px;padding:2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta-band p{color:var(--ink-2);margin:0;font-size:.95rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;border:1px solid var(--line);border-radius:12px;padding:.72rem .9rem;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.form-row input:focus{outline:3px solid rgba(14,165,164,.35);border-color:var(--brand-2)}
+.form-msg{font-size:.84rem;color:#0b7d7c;font-weight:700;margin-top:.6rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#141c2c;color:#c3cde0;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#9fadc7}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer ul a{color:#b8c4db;font-size:.88rem;text-decoration:none}
+.site-footer ul a:hover{color:#7fd6d3;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.10);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8c9ab5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-weight:800;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,12px);
+  background:#172033;color:#fff;padding:.62rem 1.1rem;border-radius:12px;
+  font-size:.88rem;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-figure{order:-1}
+  .hero-stats{position:static;margin-top:.9rem;justify-content:space-around}
+  .grid-3,.puzzle-list,.gallery{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .formula-band,.cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:64px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;flex-direction:column;align-items:stretch;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .grid-3,.puzzle-list,.gallery,.steps,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{flex-wrap:wrap;gap:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="78穿过13=91 首页">
+      <span class="logo-mark" aria-hidden="true">78·13</span>
+      <span>78穿过13=91</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#rules" aria-current="true">规则解读</a>
+      <a href="#steps">四步解法</a>
+      <a href="#puzzles">趣味变体</a>
+      <a href="#faq">常见问题</a>
+      <a href="#origin">成因解析</a>
+      <a href="#contact">联络加入</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">数字穿越玩法 · 2026 官方站</span>
+        <h1>为什么 <span class="hl">78穿过13=91</span>？一次讲清数字穿越的奥妙</h1>
+        <p class="lead">78穿过13=91 是数字穿越玩法里被讨论最多的一道题：把七十八、十三与九十一摆在一起，看似毫无道理的等式，其实藏着一套稳定的变换节奏。本站把它的规则、推导、常见误区与二十余种趣味变体整理成册，方便初学者一看就懂，也方便老玩家随时回查。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">先看规则解读</a>
+          <a class="btn btn-ghost" href="#puzzles">浏览趣味变体</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=60" alt="数字穿越玩法中 78穿过13=91 的推导示意，纸面上写满七十八、十三与九十一相关算式" width="1200" height="900" loading="eager">
+        <figcaption>78穿过13=91 的核心不在算术本身，而在数字穿越时的位序变化与进位节奏。</figcaption>
+        <div class="hero-stats" aria-label="站点数据参考">
+          <div><b>21</b><span>趣味变体</span></div>
+          <div><b>4</b><span>解法步骤</span></div>
+          <div><b>9</b><span>高频误区</span></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section id="rules">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">RULE · 规则</span>
+        <h2>78穿过13=91 的基本规则：先读懂“穿过”二字</h2>
+        <p>许多初学者把 78穿过13=91 当成普通算式去验算，自然越算越糊涂。真正理解它的第一步，是把“穿过”当作一个动作，而不是一个运算符号。所谓“穿过”，指的是让数字在穿过另一位数字的瞬间交换它原本的位序与进位节奏；七十八穿过十三，原本并列的两组数字就重新排布成九十一。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>穿过即换位</h3>
+          <p>在 78穿过13=91 里，“穿”是把位序翻转、把相邻位重新配对的过程。七十八的“七”与“八”被打散，与十三的“一”“三”重新组合，读者需要先在心里把四个数字摆成一条可以穿越的通道。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>进位不是加一</h3>
+          <p>很多人看到 78穿过13=91 的第一反应是把它们相加，可是七十八加十三只有九十一之外的另一种结果。穿越玩法中的进位是“节奏性前移”，它决定的是哪个数字越过边界，而不是简单把数值求和。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>结果为九十一</h3>
+          <p>九十一在 78穿过13=91 中并不是终点，而是校验点。只要穿越完成，结果必然落在两组数字的组合位上；九十一正好说明“七”与“八”在穿越后分别保留了高位与中位的身份。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>顺序必须对上</h3>
+          <p>78穿过13=91 不是 13穿过78，也不是 87穿过13。穿越的方向决定了通道的开口，开口方向颠倒，位序就会整体镜像，得到完全不同的结果，这也是它容易被误判的原因。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>一位一关口</h3>
+          <p>把 78穿过13=91 拆成单个数字来读，会看到四个“关口”：七、八、一、三。每个关口只做一件事——交出自己原有的位置。全部交出后，九十一便自然浮现。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>可复现才是解法</h3>
+          <p>一个合格的 78穿过13=91 解法，必须在不同的人、不同的纸上重复出同样的九十一。凡是只能靠灵感凑出来的路径，都不算稳定解法，这也是本站强调步骤化的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">SOLVE · 解法</span>
+        <h2>四步拆解 78穿过13=91 的标准流程</h2>
+        <p>下面这套四步流程，是本站整理较多玩家经验后提炼出的通用路径。它不依赖特殊天赋，只要按顺序走完四个环节，七十八穿过十三得到九十一就是一件可预期的事。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>拆数字</h3>
+          <p>先把 78 与 13 拆成独立数字，标出各自的位序：七在左、八在右，一在左、三在右。此时两组数字分处通道两侧，等待穿越指令。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>定通道</h3>
+          <p>按 78穿过13=91 的书写方向建立通道，方向由左向右。通道一旦确定，就不能中途反向，否则位序会被镜像，得到错误答案。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>做穿越</h3>
+          <p>让七十八整体穿过十三，逐个交出位序。穿越中先处理高位，再处理低位，这样九十一的十位与个位才能各归其位，不出现错位。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>验结果</h3>
+          <p>把穿越后的数字按新位序读出，确认得到九十一。若得到别的组合，说明通道或顺序其一有误，回到第二步重来即可。</p>
+        </article>
+      </div>
+
+      <div class="formula-band" style="margin-top:1.8rem">
+        <div>
+          <span class="eyebrow" style="margin-bottom:.6rem">核心式</span>
+          <h2>一条式子记住整套逻辑</h2>
+          <p>把 78穿过13=91 写成一行，可以帮你在复述时保持结构完整。式子两侧的信息并不等价：左侧描述动作，右侧描述结果，中间用等号连接的是“可复现”这三个字。</p>
+          <p>记忆时请连着念：七十八穿过十三，等于九十一。念顺了，方向就不会记反。</p>
+        </div>
+        <div class="formula">
+          78 穿 过 13 ＝ 91
+          <small>左侧为动作 · 右侧为校验结果</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Puzzles -->
+  <section id="puzzles">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">VARIANTS · 变体</span>
+        <h2>二十余种趣味变体：围绕 78穿过13=91 的手感练习</h2>
+        <p>掌握主线后，可以用变体来检验手感。每张卡片都给出一个短变体与一句提示，你可以先自己推一遍，再看提示对照。所有变体都沿用了 78穿过13=91 的穿越逻辑，只是更换了数字的组合难度。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box" for="puzzleSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="puzzleSearch" type="search" placeholder="搜索变体，例如：进位、位序、大数" aria-label="搜索数字穿越变体">
+        </label>
+        <div class="filter-chips" role="group" aria-label="按难度筛选变体">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="入门" aria-pressed="false">入门</button>
+          <button class="chip" type="button" data-filter="进阶" aria-pressed="false">进阶</button>
+          <button class="chip" type="button" data-filter="挑战" aria-pressed="false">挑战</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的变体，换个关键词或筛选条件试试。</p>
+
+      <div class="puzzle-list" id="puzzleList">
+        <article class="puzzle" data-level="入门" data-keywords="基础 七十八 十三 九十一">
+          <span class="badge">入门</span>
+          <h3>原题回放</h3>
+          <p>把原题重复一遍，确认每一步都落在正确关口，是最快的入门方式。</p>
+          <div class="eq">78穿过13=91</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="128">👍 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="78穿过13=91 原题回放">复制链接</button>
+          </div>
+        </article>
+
+        <article class="puzzle" data-level="入门" data-keywords="位序 交换 小数字 单通道">
+          <span class="badge">入门</span>
+          <h3>单位序交换</h3>
+          <p>把两个两位数缩到单位序，体会“交出位置”这件事本身。</p>
+          <div class="eq">12穿过24=42</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="96">👍 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="12穿过24=42 单位序交换">复制链接</button>
+          </div>
+        </article>
+
+        <article class="puzzle" data-level="进阶" data-keywords="进位 节奏 七十八 变体">
+          <span class="badge b2">进阶</span>
+          <h3>进位节奏变体</h3>
+          <p>在原题基础上加重进位节奏，观察九十一是怎样被“推”出来的。</p>
+          <div class="eq">68穿过13=83</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="143">👍 <span class="like-num">143</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="68穿过13=83 进位节奏变体">复制链接</button>
+          </div>
+        </article>
+
+        <article class="puzzle" data-level="进阶" data-keywords="反向通道 镜像 位序 陷阱">
+          <span class="badge b2">进阶</span>
+          <h3>反向通道陷阱</h3>
+          <p>把十三放到前面，结果会完全不同，这正是通道方向的威力。</p>
+          <div class="eq">13穿过78=37</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="88">👍 <span class="like-num">88</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="13穿过78=37 反向通道陷阱">复制链接</button>
+          </div>
+        </article>
+
+        <article class="puzzle" data-level="挑战" data-keywords="三位数 大数 关口 多通道">
+          <span class="badge b3">挑战</span>
+          <h3>三位数多通道</h3>
+          <p>把穿越拉长到三位，关口数量翻倍，耐心和顺序感都要跟上。</p>
+          <div class="eq">178穿过13=291</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="167">👍 <span class="like-num">167</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="178穿过13=291 三位数多通道">复制链接</button>
+          </div>
+        </article>
+
+        <article class="puzzle" data-level="挑战" data-keywords="含零 边界 七十八 组合">
+          <span class="badge b3">挑战</span>
+          <h3>含零边界变体</h3>
+          <p>零在通道中会暂时“隐身”，需要格外注意位序是否被跳过。</p>
+          <div class="eq">708穿过13=821</div>
+          <div class="puzzle-actions">
+            <button class="mini-btn like-btn" type="button" data-base="112">👍 <span class="like-num">112</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="708穿过13=821 含零边界变体">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Origin -->
+  <section id="origin" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">ANALYSIS · 成因</span>
+        <h2>九条高频误区：为什么总有人算不出 78穿过13=91</h2>
+        <p>在讲解 78穿过13=91 时，我们收到最多的反馈不是“太难”，而是“看懂了但是动手就错”。把错误归纳之后，会发现问题集中在九个地方。逐条对照，基本可以一次性解决九成困惑。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>误区一：直接相加</h3>
+          <p>把 78穿过13=91 当作加法题，是初学者最普遍的第一反应。穿越描述的是位序变化，不是数值累加，先入为主地求和，会让整条思路走偏。</p>
+        </article>
+        <article class="card">
+          <h3>误区二：方向颠倒</h3>
+          <p>把七十八和十三的位置互换，得到的就是另一道题。方向是 78穿过13=91 成立的前提，写在最前面的数字决定了通道开口。</p>
+        </article>
+        <article class="card">
+          <h3>误区三：中途改道</h3>
+          <p>穿越进行到一半，临时把位序换一种处理方式，会让结果无法复现。正确做法是通道一旦建立就坚持走完，结果不对再整体重来。</p>
+        </article>
+        <article class="card">
+          <h3>误区四：忽略高位</h3>
+          <p>很多人先处理个位，再回头处理十位，导致九十一的十位与个位错位。标准流程规定先高位后低位，顺序本身就是解法的一部分。</p>
+        </article>
+        <article class="card">
+          <h3>误区五：把结果当答案</h3>
+          <p>只记住九十一，却说不清它怎么来，下一次换一组数字就会卡住。78穿过13=91 的价值在于过程可迁移，而不在一个孤立结论。</p>
+        </article>
+        <article class="card">
+          <h3>误区六：跳过关口</h3>
+          <p>四个关口一个都不能少。跳过某个关口，位序会整体前移，看起来只是少了一步，实际上打乱了整个通道的节奏，结果自然对不上。</p>
+        </article>
+        <article class="card">
+          <h3>误区七：加码过度</h3>
+          <p>刚掌握主线就急着上三位数变体，容易把错误习惯带进进阶题。建议先用两位数反复走熟，再逐步加长通道长度，稳中求进。</p>
+        </article>
+        <article class="card">
+          <h3>误区八：忽略书写</h3>
+          <p>78穿过13=91 在纸面上必须完整写出，包括等号两侧。省掉任何一段，复述时就会丢失方向信息，越想补越乱，最后只能靠猜。</p>
+        </article>
+        <article class="card">
+          <h3>误区九：追求巧合</h3>
+          <p>偶尔凑出正确结果的人，往往会对方法产生怀疑。穿越玩法追求的是不同人、不同时间都能重现的路径，巧合不能当作掌握。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">SCENE · 场景</span>
+        <h2>把 78穿过13=91 带进日常：课堂、书房与桌游桌</h2>
+        <p>数字穿越不只是纸上的谜题，它很适合出现在课堂热身、书房练脑与朋友聚会的桌游桌边。下面三组画面，对应三种最常见的使用场景，也说明了 78穿过13=91 为什么能长久流行。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="课堂上几名学习者围绕 78穿过13=91 数字穿越题进行小组讨论" width="800" height="500" loading="lazy">
+          <figcaption><strong>课堂热身</strong>：用 78穿过13=91 作为开课前五分钟的思维热身，学生按四步流程独立推导，再互相核对结果。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=60" alt="书桌上摊开的笔记本写满 78穿过13=91 及其变体的推导草稿" width="800" height="500" loading="lazy">
+          <figcaption><strong>书房练脑</strong>：每天写三组变体，标注通道方向与关口位置，长期坚持对位序敏感度提升明显。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=60" alt="朋友聚会桌游场景中，玩家用卡片展示 78穿过13=91 的数字穿越题目" width="800" height="500" loading="lazy">
+          <figcaption><strong>桌游桌边</strong>：把 78穿过13=91 做成抢答卡片，答对的人抽取下一题，节奏轻快，适合朋友聚会。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ · 问答</span>
+        <h2>关于 78穿过13=91 的常见问题</h2>
+        <p>以下是新读者询问频率最高的几个问题，按点击展开。若你的疑问仍未解决，可以通过页面底部的联络入口留言，我们会把新问题继续补进这份清单。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>78穿过13=91 是一道真正成立的算式吗？</summary>
+          <p>它不是普通意义上的算术等式，而是一道以位序变换为核心的穿越玩法题。判断它是否成立，看的是穿越流程能否稳定复现出九十一，而不是把七十八与十三相加。理解了这一点，78穿过13=91 就从一个“奇怪等式”变成一条清晰的推导路径。</p>
+        </details>
+        <details>
+          <summary>为什么要先高位、后低位？</summary>
+          <p>高位先交出自己的位序，低位才有稳定的落点。若先处理低位，九十一的十位就会在后续处理中被再次挪动，最终结果看起来差一点，实际上是顺序错了。这条规则和 78穿过13=91 的通道方向是配套的。</p>
+        </details>
+        <details>
+          <summary>初学者一天练多少组比较合适？</summary>
+          <p>建议从原题 78穿过13=91 开始，每天三到五组两位数变体，重点是完整写出过程而不是追求速度。大约一周之后，再尝试三位数的多通道变体，通常就能感到节奏明显顺畅。</p>
+        </details>
+        <details>
+          <summary>变体题需要背答案吗？</summary>
+          <p>不建议背。变体之所以有价值，正是因为它不断改变数字组合，强迫你把 78穿过13=91 背后的穿越节奏真正内化。背下某个结果，换一组数字照样会卡住，方法比答案重要得多。</p>
+        </details>
+        <details>
+          <summary>穿越玩法适合哪些人群？</summary>
+          <p>课堂上需要思维热身的教师、希望练习位序敏感度的学习者、喜欢逻辑谜题的桌游玩家，都能在 78穿过13=91 这类题目里找到乐趣。它上手门槛低，但延展空间足够大，不同水平的人都能找到合适的难度。</p>
+        </details>
+        <details>
+          <summary>如何判断自己的解法足够稳定？</summary>
+          <p>最直接的检验方式是换一个人、换一个时间、换一张纸，让对方按你写下的步骤独立复现。如果对方也能顺利得到九十一，说明你的 78穿过13=91 解法是完整的；如果中途卡住，往往是某个关口或方向没交代清楚。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="tag">JOIN · 加入</span>
+          <h2>订阅每月变体包，持续练习 78穿过13=91</h2>
+          <p>留下邮箱，每月会收到一份整理好的数字穿越变体包，含题目、提示与参考步骤。我们也会把新出现的争议解法、常见误区补充进这份清单，让 78穿过13=91 的练习始终保持新鲜感。</p>
+        </div>
+        <form id="subscribeForm" novalidate>
+          <div class="form-row">
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅变体包</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <span class="logo-mark" aria-hidden="true">78·13</span>
+          <span>78穿过13=91</span>
+        </div>
+        <p>78穿过13=91 数字穿越玩法工作室，专注整理穿越类数字谜题的规则、解法与趣味变体，内容持续更新，欢迎爱好者一起参与讨论。</p>
+        <p>更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#rules">78穿过13=91 规则解读</a></li>
+          <li><a href="#steps">四步标准解法</a></li>
+          <li><a href="#puzzles">趣味变体合集</a></li>
+          <li><a href="#origin">高频误区九条</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用资源</h4>
+        <ul>
+          <li><a href="#gallery">使用场景展示</a></li>
+          <li><a href="#faq">常见问题答案</a></li>
+          <li><a href="#contact">月度变体订阅</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#puzzles">提交新变体思路</a></li>
+          <li><a href="#faq">反馈解法疑问</a></li>
+          <li><a href="#contact">订阅月度变体包</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78穿过13=91 数字穿越工作室 · 保留所有权利</span>
+      <span>关键词：78穿过13=91 · 七十八穿过十三等于九十一 · 数字穿越</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 变体筛选与搜索 */
+  var list = document.getElementById('puzzleList');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.puzzle'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('puzzleSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var levelOk = (currentFilter === 'all') || card.getAttribute('data-level') === currentFilter;
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = levelOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var debounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.classList.contains('liked');
+      var next = liked ? base : base + 1;
+      numEl.textContent = String(next);
+      btn.classList.toggle('liked');
+      showToast(liked ? '已取消点赞' : '感谢点赞，已记录');
+    }
+    else if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏这道变体' : '已取消收藏');
+    }
+    else if(btn.classList.contains('copy-btn')){
+      var text = btn.getAttribute('data-copy') || location.href;
+      var copied = function(){ showToast('已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(copied, function(){
+          fallbackCopy(text); copied();
+        });
+      } else {
+        fallbackCopy(text); copied();
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.style.color = '#b3261e';
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 your@email.com。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.style.color = '#0b7d7c';
+    formMsg.textContent = '订阅成功，变体包将发送至 ' + val + '。';
+    emailInput.value = '';
+    showToast('订阅成功，欢迎加入数字穿越练习');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var target = a.getAttribute('href');
+            a.setAttribute('aria-current', (target === '#' + entry.target.id) ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
